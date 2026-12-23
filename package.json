@@ -546,6 +546,7 @@
     "typeorm": {
       "ioredis": "$ioredis"
     },
-    "puppeteer": "$puppeteer"
+    "puppeteer": "$puppeteer",
+    "unzipper": "0.12.5"
   }
 }
